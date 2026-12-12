@@ -5,24 +5,24 @@ function Body() {
 
 
   return (
+
     <div className="main">
       <div className="sidebar">
         <div className="side-h">
           <h3>Categories</h3>
-          <span>⌃</span>
         </div>
 
         <div className="categories">
-          <button>🚘<br />SUV</button>
-          <button>🚘<br />Sedan</button>
-          <button>🚘<br />Coupé</button>
-          <button>🚘<br />Convertible</button>
+          <button>SUV</button>
+          <button>Sedan</button>
+          <button>Coupé</button>
+          <button>Convertible</button>
         </div>
         <hr />
 
         <div className="side-heading">
-          <h3>Serie</h3>
-          <span>⌃</span>
+          <h3>Series</h3>
+         
         </div>
 
         <div className="series">
@@ -37,7 +37,7 @@ function Body() {
 
         <div className="side-h">
           <h3>Drivetrain variants</h3>
-          <span>⌃</span>
+          
         </div>
 
         <div className="fuel">
@@ -93,9 +93,10 @@ function Body() {
         </div>
 
       </div>
-      
+
     </div>
   );
 }
 
 export default Body;
+
