@@ -1,0 +1,223 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  background: rgb(255, 255, 255);
+  color: #333;
+}
+
+/* Header */
+.navbar{
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 17px;
+}
+.navbtn{
+  padding-left: 10px;
+}
+.navimg img{
+  width: 40px;
+  height: auto;
+}
+.navbtn ul {
+    display: flex;
+
+}
+
+.navbtn ul li{
+  padding: 10px;
+  font-weight: bold;
+  list-style: none;
+}
+select{
+  border: 0px;
+  font-weight: bold;
+}
+/* Main */
+
+.main {
+  display: flex;
+
+ 
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 300px;
+  padding: 25px 30px 20px 0;
+}
+
+/* H */
+
+.side-h {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.side-heading h3 {
+  font-size: 20px;
+  font-weight: normal;
+}
+
+.side-h span {
+  font-size: 22px;
+}
+
+/* Categories */
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.categories button {
+  width: 48%;
+  height: 67px;
+  background: white;
+  border: 1px solid #aaa;
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+}
+
+.categories button:hover {
+  border: 1px solid #0879bd;
+}
+
+/* Divider */
+
+.sidebar hr {
+  border: none;
+  border-top: 1px solid #aaa;
+  margin: 22px 0 25px;
+}
+.content{
+  width: 100%;
+}
+
+/* Serie */
+
+.series {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.series button {
+  width: 30%;
+  height: 39px;
+  background: white;
+  border: 1px solid #aaa;
+  font-size: 16px;
+  color: #555;
+  cursor: pointer;
+}
+
+.series button:hover {
+  border: 1px solid #0879bd;
+}
+
+/* fuel */
+
+.fuel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.fuel button {
+  width: 48%;
+  height: 73px;
+  background: white;
+  border: 1px solid #aaa;
+  color: #555;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.fuel button span {
+  display: block;
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+
+.fuel button:hover {
+  border: 1px solid #0879bd;
+}
+
+/* Cars */
+
+.cars {
+  display: flex;
+  gap: 8px;
+}
+
+.card {
+  width: 33.33%;
+  background: white;
+  padding: 24px 20px;
+  min-height: 320px;
+}
+
+.card span {
+  background: #e5e5e5;
+  font-size: 12px;
+  padding: 3px 5px;
+}
+
+.card .new {
+  background: #555;
+  color: white;
+  margin-left: 3px;
+}
+
+.card h1 {
+  font-size: 32px;
+  font-weight: normal;
+  margin-top: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  margin-top: 20px;
+}
+
+.card .electric {
+  color: #0879bd;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+
+/* Footer */
+
+.footer {
+  margin: 3px;
+  padding: 2px ;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer p {
+  font-size: 13px;
+  color: #777;
+}
+
